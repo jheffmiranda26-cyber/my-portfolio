@@ -53,7 +53,7 @@ Automated expense tracking and Claude API consumption reporting — full spend v
 
 ## 🌐 Portfolio
 
-**Live site:** [View Portfolio](https://your-github-pages-url-here)
+**Live site:** [View Portfolio](https://jheffmiranda26-cyber.github.io/my-portfolio/)
 
 Built with vanilla HTML, CSS, and JavaScript — no frameworks. Features a particle network hero, scroll-reveal animations, and a testimonial carousel.
 
